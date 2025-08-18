@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="./assets/css/toDo.css">
+  <link rel="stylesheet" href="./css/toDo.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme&amp;family=Space+Mono&amp;display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="css/toDo.css">
   <title>ToDo</title>
 </head>
 <body>
@@ -16,14 +17,15 @@
       </h1>
   
       <form class="form" action="">
-        <input class="form-input" type="text">
+        <input class="form-input" type="text" data-form-input>
         <button class="form-button" data-form-button> Novo Item </button>
       </form>
 
-      <ul class="list">
-      
+      <ul class="list" data-list>
+       
       </ul>
     </div>
+  </div>
     <script src="script.js"></script>
 </body>
 </html>
