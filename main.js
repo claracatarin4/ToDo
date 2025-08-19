@@ -1,3 +1,6 @@
+import BotaoConclui from "./components/concluirTarefa.js";
+import DeletarTarefa from "./components/deletaTarefa.js";
+
 const criarTarefa = (evento) => {
     evento.preventDefault();
     const lista = document.querySelector("[data-list]");
@@ -12,7 +15,9 @@ const criarTarefa = (evento) => {
 
     lista.appendChild(tarefa);
     tarefa.appendChild(BotaoConclui());
+    tarefa.appendChild(DeletarTarefa());
     input.value = "";
+
 
 };
 
@@ -22,25 +27,6 @@ const novaTarefa = document.querySelector("[data-form-button]");
 novaTarefa.addEventListener('click', criarTarefa);
 
 
-const BotaoConclui = () => {
-    const criarBotao = document.createElement("button");
-    criarBotao.classList.add("check-button");
-    criarBotao.innerText = 'Concluir';
-
-
-    criarBotao.addEventListener('click', concluirTarefa);
-    return criarBotao;
-
-
-
-}
-
-const concluirTarefa = (evento) => {
-
-    const finalizar = evento.target //button
-    const tarefaCompleta = finalizar.parentElement; //li
-    tarefaCompleta.classList.toggle('done'); 
-};
 
 
 
